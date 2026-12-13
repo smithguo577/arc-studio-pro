@@ -123,3 +123,4 @@ The app runs on touch-capable Windows devices, and basic navigation works with t
 Arc Studio Pro is a product of Arc Studio. Windows is a trademark of Microsoft Corporation. Feature availability, collaboration plans, and export options may change between versions, so check the in-app release notes for the current release.
 
 <!-- m:87bda20421 -->
+
